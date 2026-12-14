@@ -1,0 +1,6 @@
+[project]
+name = "gecko-gdb-mcp"
+version = "0.1.0"
+description = "C++ hooks in a live Firefox: an MCP server over gdb"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.1.1"]
